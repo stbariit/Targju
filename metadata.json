@@ -1,0 +1,6 @@
+{
+  "name": "PulseStream",
+  "description": "Mobile-first streaming video and audio player with background lock-screen controls, queue management, playlists, history, favorites, and sleep timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
